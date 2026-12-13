@@ -4,6 +4,8 @@
 [![License: MIT](https://img.shields.io/badge/license-MIT-blue.svg)](LICENSE)
 ![Python 3.11+](https://img.shields.io/badge/python-3.11%2B-blue)
 
+> **Status: Completed / Frozen.** This study is complete and frozen; no further runs or automated dependency updates are planned.
+
 What does an LLM add to a prediction-market price from its own knowledge, before it does any
 research? A leakage-safe baseline on Polymarket.
 
